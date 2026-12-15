@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dalinplug-billing"
+version = "0.1.0"
+description = "Dalinplug Billing SDK: checkout sessions, plan checks, usage limits and webhook verification"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+
+readme = "README.md"
+
+[tool.setuptools]
+packages = ["dalinplug_billing"]
+
+[project.urls]
+Homepage = "https://dalinplug.com"
+Source = "https://github.com/dalinplug/billing-python"
+Issues = "https://github.com/dalinplug/billing-python/issues"
